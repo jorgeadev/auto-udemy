@@ -25,6 +25,7 @@ auto-udemy/
 ## Backend Setup
 
 ### 1. Navigate to the backend directory
+
 ```bash
 cd backend
 ```
@@ -32,23 +33,27 @@ cd backend
 ### 2. Create and activate a virtual environment
 
 **Windows:**
+
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
 ```
 
 **Linux/Mac:**
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 ```
 
 ### 3. Install dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
 ### 4. Configure environment variables
+
 ```bash
 # Copy the example environment file
 cp .env.example .env
@@ -58,6 +63,7 @@ cp .env.example .env
 ```
 
 ### 5. Run the backend server
+
 ```bash
 python app.py
 ```
@@ -67,16 +73,19 @@ The backend server will start at `http://localhost:5000`
 ## Frontend Setup
 
 ### 1. Navigate to the frontend directory
+
 ```bash
 cd frontend
 ```
 
 ### 2. Install dependencies
+
 ```bash
 pnpm install
 ```
 
 ### 3. Run the development server
+
 ```bash
 pnpm dev
 ```
@@ -84,6 +93,7 @@ pnpm dev
 The frontend will start at `http://localhost:5173` (default Vite port)
 
 ### 4. Build for production
+
 ```bash
 pnpm build
 ```
@@ -93,6 +103,7 @@ pnpm build
 ### Option 1: Using separate terminals
 
 **Terminal 1 - Backend:**
+
 ```bash
 cd backend
 source .venv/Scripts/activate  # Windows
@@ -100,6 +111,7 @@ python app.py
 ```
 
 **Terminal 2 - Frontend:**
+
 ```bash
 cd frontend
 pnpm dev
@@ -118,9 +130,11 @@ cd frontend && pnpm dev
 ## API Endpoints
 
 ### Health Check
+
 - **GET** `/api/health` - Check if the API is running
 
 ### Example Endpoints
+
 - **GET** `/api/example` - Get example data
 - **POST** `/api/example` - Post example data
 
@@ -133,11 +147,13 @@ cd frontend && pnpm dev
 ## Technologies
 
 **Backend:**
+
 - Flask 3.0.0
 - Flask-CORS
 - Python-dotenv
 
 **Frontend:**
+
 - React
 - TypeScript
 - Vite

@@ -1,0 +1,6 @@
+2026-01-21 01:31:04 - INFO - [logger.py:109] - ================================================================================
+2026-01-21 01:31:04 - INFO - [logger.py:110] - Auto Udemy - Logging Session Started
+2026-01-21 01:31:04 - INFO - [logger.py:111] - Log File: D:\PROGRAMING\MY-SCRIPTS\auto-udemy\console\logs\auto_udemy_20260121_013104.log
+2026-01-21 01:31:04 - INFO - [logger.py:112] - Timestamp: 2026-01-21 01:31:04
+2026-01-21 01:31:04 - INFO - [logger.py:113] - Python version: 3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:58) [MSC v.1929 64 bit (AMD64)]
+2026-01-21 01:31:04 - INFO - [logger.py:114] - ================================================================================
